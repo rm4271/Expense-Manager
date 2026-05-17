@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Wallet body -->
+    <path
+        android:fillColor="#DBE5DD"
+        android:pathData="M20,30 L100,30 Q105,30 105,35 L105,90 Q105,95 100,95 L20,95 Q15,95 15,90 L15,35 Q15,30 20,30z"/>
+    <!-- Wallet flap -->
+    <path
+        android:fillColor="#BFC9C1"
+        android:pathData="M15,45 L105,45 L105,35 Q105,30 100,30 L20,30 Q15,30 15,35z"/>
+    <!-- Card slot -->
+    <path
+        android:fillColor="#FBFDF8"
+        android:pathData="M70,55 L95,55 Q98,55 98,58 L98,72 Q98,75 95,75 L70,75 Q67,75 67,72 L67,58 Q67,55 70,55z"/>
+    <!-- Card slot circle -->
+    <path
+        android:fillColor="#006C4C"
+        android:pathData="M82.5,65m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+    <!-- Coins scattered -->
+    <path
+        android:fillColor="#89F8C7"
+        android:pathData="M35,75m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+    <path
+        android:fillColor="#6CDBAC"
+        android:pathData="M50,80m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+    <!-- Rupee symbol on coin -->
+    <path
+        android:fillColor="#006C4C"
+        android:strokeWidth="1.5"
+        android:pathData="M32,71 L38,71 M32,74 L38,74 M35,71 L35,79 M33,79 L37,75"/>
+</vector>
