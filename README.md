@@ -1,5 +1,9 @@
 # RupeeRadar
-
+<p align="center">
+  <img src="assets/rupeeradar-logo.png" 
+       alt="RupeeRadar Logo" 
+       width="320">
+</p>
 **RupeeRadar** is a Java-based Android expense tracking application designed to simplify personal finance management. It combines manual transaction tracking with SMS-based transaction detection, monthly budgeting, and visual spending insights.
 
 ## Features
